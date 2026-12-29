@@ -1,0 +1,6 @@
+{
+  "name": "PEKDEV — Digital Solutions & Innovation",
+  "description": "Plateforme officielle de PEKDEV, entreprise technologique burundaise : services numériques, équipe par exercice, organigramme, assistant intelligent, espace membre et gestion administrative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
